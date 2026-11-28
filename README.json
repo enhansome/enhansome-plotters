@@ -434,8 +434,8 @@
                 "id": 41148102,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:53:09Z",
-                "open_issues": 148,
+                "last_commit": "2026-11-28T16:03:15Z",
+                "open_issues": 145,
                 "owner": "cncjs",
                 "repo": "cncjs",
                 "stars": 2672,
@@ -471,7 +471,7 @@
                 "language": "Java",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-26T07:08:03Z",
-                "open_issues": 197,
+                "open_issues": 198,
                 "owner": "winder",
                 "repo": "Universal-G-Code-Sender",
                 "stars": 2291,
@@ -620,7 +620,7 @@
                 "open_issues": 510,
                 "owner": "vlachoudis",
                 "repo": "bCNC",
-                "stars": 1762,
+                "stars": 1763,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -638,10 +638,10 @@
                 "language": "C#",
                 "license": "NOASSERTION",
                 "last_commit": "2025-05-29T16:00:01Z",
-                "open_issues": 651,
+                "open_issues": 653,
                 "owner": "arkypita",
                 "repo": "LaserGRBL",
-                "stars": 1678,
+                "stars": 1679,
                 "topics": [
                   "engraver",
                   "gcode",
@@ -733,7 +733,7 @@
                 "open_issues": 13,
                 "owner": "evil-mad",
                 "repo": "axidraw",
-                "stars": 468,
+                "stars": 469,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -1081,7 +1081,7 @@
                 "open_issues": 12,
                 "owner": "fogleman",
                 "repo": "ln",
-                "stars": 3524,
+                "stars": 3525,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -1124,8 +1124,8 @@
                 "id": 11617405,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T21:20:49Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-28T20:40:22Z",
+                "open_issues": 23,
                 "owner": "autotrace",
                 "repo": "autotrace",
                 "stars": 757,
@@ -1453,7 +1453,7 @@
                 "open_issues": 293,
                 "owner": "svg",
                 "repo": "svgo",
-                "stars": 22845,
+                "stars": 22844,
                 "topics": [
                   "cli",
                   "hacktoberfest",
@@ -1480,10 +1480,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-01T14:37:53Z",
-                "open_issues": 64,
+                "open_issues": 65,
                 "owner": "abey79",
                 "repo": "vpype",
-                "stars": 986,
+                "stars": 987,
                 "topics": [
                   "generative-art",
                   "hacktoberfest",
@@ -1709,10 +1709,10 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2026-07-21T15:01:30Z",
-            "open_issues": 44,
+            "open_issues": 46,
             "owner": "terkelg",
             "repo": "awesome-creative-coding",
-            "stars": 15665,
+            "stars": 15667,
             "topics": [
               "3d-graphics",
               "art",
@@ -1791,7 +1791,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:21:37.485Z",
+    "last_updated": "2026-11-28T21:24:15.553Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of code and resources for computer-controlled drawing machines and other visual art robots.",
@@ -1800,7 +1800,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2025-12-03T21:39:31Z",
-      "open_issues": 13,
+      "open_issues": 12,
       "owner": "beardicus",
       "repo": "awesome-plotters",
       "stars": 1492,
