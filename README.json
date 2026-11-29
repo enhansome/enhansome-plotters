@@ -434,11 +434,11 @@
                 "id": 41148102,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T16:03:15Z",
-                "open_issues": 145,
+                "last_commit": "2026-11-29T15:25:45Z",
+                "open_issues": 147,
                 "owner": "cncjs",
                 "repo": "cncjs",
-                "stars": 2672,
+                "stars": 2671,
                 "topics": [
                   "cnc",
                   "cnc-milling-controller",
@@ -470,11 +470,11 @@
                 "id": 4801382,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T07:08:03Z",
-                "open_issues": 198,
+                "last_commit": "2026-11-29T14:54:37Z",
+                "open_issues": 194,
                 "owner": "winder",
                 "repo": "Universal-G-Code-Sender",
-                "stars": 2291,
+                "stars": 2292,
                 "topics": [
                   "cnc",
                   "g2core",
@@ -620,7 +620,7 @@
                 "open_issues": 510,
                 "owner": "vlachoudis",
                 "repo": "bCNC",
-                "stars": 1763,
+                "stars": 1764,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -754,7 +754,7 @@
                 "open_issues": 157,
                 "owner": "inkcut",
                 "repo": "inkcut",
-                "stars": 443,
+                "stars": 444,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -1102,7 +1102,7 @@
                 "open_issues": 7,
                 "owner": "LingDong-",
                 "repo": "linedraw",
-                "stars": 879,
+                "stars": 881,
                 "topics": [
                   "artwork",
                   "convert-images",
@@ -1124,11 +1124,11 @@
                 "id": 11617405,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-28T20:40:22Z",
-                "open_issues": 23,
+                "last_commit": "2026-11-29T18:59:47Z",
+                "open_issues": 21,
                 "owner": "autotrace",
                 "repo": "autotrace",
-                "stars": 757,
+                "stars": 758,
                 "topics": [
                   "hacktoberfest",
                   "svg",
@@ -1153,7 +1153,7 @@
                 "open_issues": 49,
                 "owner": "SonarSonic",
                 "repo": "DrawingBotV3",
-                "stars": 536,
+                "stars": 537,
                 "topics": [
                   "drawing-application",
                   "gcode",
@@ -1453,7 +1453,7 @@
                 "open_issues": 293,
                 "owner": "svg",
                 "repo": "svgo",
-                "stars": 22844,
+                "stars": 22846,
                 "topics": [
                   "cli",
                   "hacktoberfest",
@@ -1480,7 +1480,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-01T14:37:53Z",
-                "open_issues": 65,
+                "open_issues": 66,
                 "owner": "abey79",
                 "repo": "vpype",
                 "stars": 987,
@@ -1709,10 +1709,10 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2026-07-21T15:01:30Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "terkelg",
             "repo": "awesome-creative-coding",
-            "stars": 15667,
+            "stars": 15671,
             "topics": [
               "3d-graphics",
               "art",
@@ -1751,7 +1751,7 @@
             "open_issues": 15,
             "owner": "kosmos",
             "repo": "awesome-generative-art",
-            "stars": 1857,
+            "stars": 1858,
             "topics": [
               "artists",
               "awesome",
@@ -1791,7 +1791,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:24:15.553Z",
+    "last_updated": "2026-11-29T21:28:11.715Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of code and resources for computer-controlled drawing machines and other visual art robots.",
@@ -1800,7 +1800,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2025-12-03T21:39:31Z",
-      "open_issues": 12,
+      "open_issues": 13,
       "owner": "beardicus",
       "repo": "awesome-plotters",
       "stars": 1492,
