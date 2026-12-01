@@ -417,7 +417,7 @@
                 "open_issues": 567,
                 "owner": "grbl",
                 "repo": "grbl",
-                "stars": 6337,
+                "stars": 6339,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -434,8 +434,8 @@
                 "id": 41148102,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T15:25:45Z",
-                "open_issues": 147,
+                "last_commit": "2026-11-30T15:08:13Z",
+                "open_issues": 144,
                 "owner": "cncjs",
                 "repo": "cncjs",
                 "stars": 2671,
@@ -470,11 +470,11 @@
                 "id": 4801382,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T14:54:37Z",
-                "open_issues": 194,
+                "last_commit": "2026-11-30T08:37:47Z",
+                "open_issues": 195,
                 "owner": "winder",
                 "repo": "Universal-G-Code-Sender",
-                "stars": 2292,
+                "stars": 2293,
                 "topics": [
                   "cnc",
                   "g2core",
@@ -508,7 +508,7 @@
                 "open_issues": 20,
                 "owner": "arpruss",
                 "repo": "gcodeplot",
-                "stars": 200,
+                "stars": 201,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -620,7 +620,7 @@
                 "open_issues": 510,
                 "owner": "vlachoudis",
                 "repo": "bCNC",
-                "stars": 1764,
+                "stars": 1765,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:29.230Z"
@@ -638,10 +638,10 @@
                 "language": "C#",
                 "license": "NOASSERTION",
                 "last_commit": "2025-05-29T16:00:01Z",
-                "open_issues": 653,
+                "open_issues": 655,
                 "owner": "arkypita",
                 "repo": "LaserGRBL",
-                "stars": 1679,
+                "stars": 1680,
                 "topics": [
                   "engraver",
                   "gcode",
@@ -667,7 +667,7 @@
                 "open_issues": 24,
                 "owner": "svenhb",
                 "repo": "GRBL-Plotter",
-                "stars": 910,
+                "stars": 911,
                 "topics": [
                   "cad",
                   "cam",
@@ -708,7 +708,7 @@
                 "open_issues": 40,
                 "owner": "nornagon",
                 "repo": "saxi",
-                "stars": 504,
+                "stars": 505,
                 "topics": [
                   "axidraw",
                   "plotter",
@@ -1124,8 +1124,8 @@
                 "id": 11617405,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-29T18:59:47Z",
-                "open_issues": 21,
+                "last_commit": "2026-11-30T18:42:40Z",
+                "open_issues": 17,
                 "owner": "autotrace",
                 "repo": "autotrace",
                 "stars": 758,
@@ -1153,7 +1153,7 @@
                 "open_issues": 49,
                 "owner": "SonarSonic",
                 "repo": "DrawingBotV3",
-                "stars": 537,
+                "stars": 538,
                 "topics": [
                   "drawing-application",
                   "gcode",
@@ -1333,7 +1333,7 @@
                 "open_issues": 0,
                 "owner": "piebro",
                 "repo": "plotting-maps",
-                "stars": 113,
+                "stars": 114,
                 "topics": [
                   "map",
                   "openstreetmap",
@@ -1453,7 +1453,7 @@
                 "open_issues": 293,
                 "owner": "svg",
                 "repo": "svgo",
-                "stars": 22846,
+                "stars": 22851,
                 "topics": [
                   "cli",
                   "hacktoberfest",
@@ -1712,7 +1712,7 @@
             "open_issues": 47,
             "owner": "terkelg",
             "repo": "awesome-creative-coding",
-            "stars": 15671,
+            "stars": 15679,
             "topics": [
               "3d-graphics",
               "art",
@@ -1791,7 +1791,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:28:11.715Z",
+    "last_updated": "2026-12-01T04:15:33.859Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of code and resources for computer-controlled drawing machines and other visual art robots.",
@@ -1803,7 +1803,7 @@
       "open_issues": 13,
       "owner": "beardicus",
       "repo": "awesome-plotters",
-      "stars": 1492,
+      "stars": 1493,
       "topics": [
         "awesome",
         "awesome-list",
